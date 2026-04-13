@@ -9,7 +9,7 @@
 - [amadeus-hotels](https://clawskills.sh/skills/kesslerio-amadeus-hotels) - Search hotel prices and availability via Amadeus API.
 - [amazon-competitor-analyzer](https://clawskills.sh/skills/phheng-amazon-competitor-analyzer) - Scrapes Amazon product data from ASINs.
 - [amazon-orders](https://clawskills.sh/skills/pfernandez98-amazon-orders) - Download and query your Amazon order history via an unofficial Python API and CLI.
-- [anylist](https://clawskills.sh/skills/mjrussell-anylist) - Manage grocery and shopping lists via AnyList.
+- [apiclaw](https://clawhub.ai/apiclaw) - Real-time Amazon product data, reviews, competitor intelligence, and market analysis for AI agents.
 - [atoship](https://clawskills.sh/skills/atoship-dev-atoship) - Ship packages with AI — compare rates across USPS, FedEx, and UPS, buy discounted labels, track shipments.
 - [black-box](https://clawskills.sh/skills/lilyjazz-black-box) - Indestructible audit logs for agent actions, stored in TiDB Zero.
 - [boj-mcp](https://clawskills.sh/skills/ajtgjmdjp-boj-mcp) - Access Bank of Japan (BOJ/日本銀行) statistical data — price indices (CGPI, SPPI), flow of funds, balance of payments.
